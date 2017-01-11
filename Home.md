@@ -3,7 +3,6 @@
 build error messages
 ```
 1>------ Build started: Project: opencv_ffmpeg, Configuration: Release Win32 ------
-2>------ Build started: Project: (EXAMPLE) bagofwords_classification, Configuration: Release Win32 ------
 1>libavformat.a(aviobuf.o) : error LNK2026: module unsafe for SAFESEH image.
 1>libavformat.a(utils.o) : error LNK2026: module unsafe for SAFESEH image.
 1>libavformat.a(allformats.o) : error LNK2026: module unsafe for SAFESEH image.
@@ -619,27 +618,7 @@ build error messages
 1>libcoldname_.a(strncasecmp.o) : error LNK2026: module unsafe for SAFESEH image.
 1>     Creating library C:/OpenCV/OpenCV-2.2.0/build/lib/Release/opencv_ffmpeg220.lib and object C:/OpenCV/OpenCV-2.2.0/build/lib/Release/opencv_ffmpeg220.exp
 1>C:\OpenCV\OpenCV-2.2.0\build\bin\Release\opencv_ffmpeg220.dll : fatal error LNK1281: Unable to generate SAFESEH image.
-2>  bagofwords_classification.cpp
-2>C:\OpenCV\OpenCV-2.2.0\modules\flann\include\opencv2/flann/dist.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
-2>C:\OpenCV\OpenCV-2.2.0\samples\cpp\bagofwords_classification.cpp(858): error C2039: 'bind2nd' : is not a member of 'std'
-2>C:\OpenCV\OpenCV-2.2.0\samples\cpp\bagofwords_classification.cpp(858): error C3861: 'bind2nd': identifier not found
-2>C:\OpenCV\OpenCV-2.2.0\samples\cpp\bagofwords_classification.cpp(988): error C2039: 'bind2nd' : is not a member of 'std'
-2>C:\OpenCV\OpenCV-2.2.0\samples\cpp\bagofwords_classification.cpp(988): error C3861: 'bind2nd': identifier not found
-2>C:\OpenCV\OpenCV-2.2.0\samples\cpp\bagofwords_classification.cpp(1813): error C2678: binary '==' : no operator found which takes a left-hand operand of type 'std::ifstream' (or there is no acceptable conversion)
-2>          C:\Program Files (x86)\Windows Kits\8.1\Include\shared\guiddef.h(192): could be 'bool operator ==(const GUID &,const GUID &)'
-2>          C:\OpenCV\OpenCV-2.2.0\modules\core\include\opencv2/core/mat.hpp(2175): or       'bool cv::operator ==(const cv::SparseMatConstIterator &,const cv::SparseMatConstIterator &)'
-2>          C:\OpenCV\OpenCV-2.2.0\modules\core\include\opencv2/core/mat.hpp(1824): or       'bool cv::operator ==(const cv::MatConstIterator &,const cv::MatConstIterator &)'
-2>          C:\OpenCV\OpenCV-2.2.0\modules\core\include\opencv2/core/mat.hpp(1213): or       'cv::MatExpr cv::operator ==(double,const cv::Mat &)'
-2>          C:\OpenCV\OpenCV-2.2.0\modules\core\include\opencv2/core/mat.hpp(1212): or       'cv::MatExpr cv::operator ==(const cv::Mat &,double)'
-2>          C:\OpenCV\OpenCV-2.2.0\modules\core\include\opencv2/core/mat.hpp(1211): or       'cv::MatExpr cv::operator ==(const cv::Mat &,const cv::Mat &)'
-2>          C:\OpenCV\OpenCV-2.2.0\modules\core\include\opencv2/core/operations.hpp(2811): or       'bool cv::operator ==(const cv::FileNodeIterator &,const cv::FileNodeIterator &)'
-2>          C:\OpenCV\OpenCV-2.2.0\modules\core\include\opencv2/core/operations.hpp(1977): or       'bool cv::operator ==(const cv::Range &,const cv::Range &)'
-2>          C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\include\system_error(410): or       'bool std::operator ==(const std::error_condition &,const std::error_code &) throw()'
-2>          C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\include\system_error(402): or       'bool std::operator ==(const std::error_code &,const std::error_condition &) throw()'
-2>          C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\include\exception(507): or       'bool std::operator ==(const std::exception_ptr &,std::nullptr_t)'
-2>          C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\include\exception(502): or       'bool std::operator ==(std::nullptr_t,const std::exception_ptr &)'
-2>          C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\include\exception(497): or       'bool std::operator ==(const std::exception_ptr &,const std::exception_ptr &)'
-2>          while trying to match the argument list '(std::ifstream, bool)'
-========== Build: 0 succeeded, 2 failed, 100 up-to-date, 0 skipped ==========
-
+========== Build: 0 succeeded, 1 failed, 31 up-to-date, 0 skipped ==========
 ```
+
+opencv_ffmpeg's [Project Property] -> Linker -> Advanced -> Image Has Safe Exception Handlers -> No(\SAFESEH:NO)
