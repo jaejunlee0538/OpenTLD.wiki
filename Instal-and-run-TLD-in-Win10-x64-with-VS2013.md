@@ -11,3 +11,5 @@
 1. build INSTALL
 
 1. follow the [instructions](https://github.com/zk00006/OpenTLD/wiki/Installation)
+
+1. run `run_TLD.m`
